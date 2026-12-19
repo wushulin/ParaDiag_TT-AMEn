@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "N": 31,
+  "Nt": 32,
+  "outer_iterations": 2,
+  "tt_svd_tolerance": 1E-5,
+  "iterations": [
+    {
+      "N": 31,
+      "Nt": 32,
+      "outer_iteration": 1,
+      "tt_svd_tolerance": 1E-5,
+      "tt_core_bytes": 106144,
+      "dense_bytes": 1.5252992E+7,
+      "storage_percent": 0.69588969823100932,
+      "max_relative_error": 7.1148312202445691E-6,
+      "max_rank": 3,
+      "median_rank": 1,
+      "max_direct_block_relres": 2.9391798240262905E-14
+    },
+    {
+      "N": 31,
+      "Nt": 32,
+      "outer_iteration": 2,
+      "tt_svd_tolerance": 1E-5,
+      "tt_core_bytes": 1.35656E+6,
+      "dense_bytes": 1.5252992E+7,
+      "storage_percent": 8.8937304890738815,
+      "max_relative_error": 8.5888313637091929E-6,
+      "max_rank": 10,
+      "median_rank": 10,
+      "max_direct_block_relres": 2.9176917253657941E-14
+    }
+  ]
+}

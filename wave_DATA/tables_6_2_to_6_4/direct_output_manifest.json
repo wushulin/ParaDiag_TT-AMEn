@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "timing_protocol": "One untimed warm-up per backend, followed by three independent repetitions; reported times are medians",
+  "sources": [
+    {
+      "example": "E1",
+      "source_run_id": "20261113_014407_e1",
+      "records": "../source_runs/20261113_014407_e1/",
+      "memory_budget_bytes": 16644472832.0,
+      "hardware_id": "PCWIN64|Intel64 Family 6 Model 183 Stepping 1, GenuineIntel|MATLAB-2025a|threads-8",
+      "suite_config_hash": "1f1fdf950d3a20f6f8f90690f18f4135cc6e43604e220cc469ea8a910aa297b1"
+    },
+    {
+      "example": "E2",
+      "source_run_id": "20261113_021031_e2",
+      "records": "../source_runs/20261113_021031_e2/",
+      "memory_budget_bytes": 15763398656.0,
+      "hardware_id": "PCWIN64|Intel64 Family 6 Model 183 Stepping 1, GenuineIntel|MATLAB-2025a|threads-8",
+      "suite_config_hash": "39e340d4f3fa859dee45289f9aea476f1fd350d6d7fc697b4f6028d1fb68411b"
+    },
+    {
+      "example": "E3",
+      "source_run_id": "20261113_024337_e3",
+      "records": "../source_runs/20261113_024337_e3/",
+      "memory_budget_bytes": 15202635776.0,
+      "hardware_id": "PCWIN64|Intel64 Family 6 Model 183 Stepping 1, GenuineIntel|MATLAB-2025a|threads-8",
+      "suite_config_hash": "30780d95c1ff8073095233c69fcf4f506599cb853a9d1759049776642e530f6d"
+    }
+  ],
+  "tables": [
+    {
+      "file": "table_6_2_ttamen_vs_dst.csv",
+      "source_run_id": "20261113_014407_e1"
+    },
+    {
+      "file": "table_6_3_ttamen_vs_sparse_lu.csv",
+      "source_run_id": "20261113_021031_e2"
+    },
+    {
+      "file": "table_6_4_ttamen_vs_gmres_ilutp.csv",
+      "source_run_id": "20261113_024337_e3"
+    }
+  ],
+  "figures": [
+    {
+      "file": "tables_6_2_to_6_4/E1_AMEn_iter.pdf",
+      "data_file": "tables_6_2_to_6_4/E1_AMEn_iter.csv",
+      "source_run_id": "20261113_014407_e1",
+      "repeat_id": 2,
+      "case_id": "E1_regular_constant_N63_Nt64_a0p01_fgmres_eta1em05_ttamen",
+      "sha256": "af7baca9a88be4dd067bedc7f26d55f3532814dd8425c87f48d1d9ea7c011411"
+    },
+    {
+      "file": "tables_6_2_to_6_4/E2_AMEn_iter.pdf",
+      "data_file": "tables_6_2_to_6_4/E2_AMEn_iter.csv",
+      "source_run_id": "20261113_021031_e2",
+      "repeat_id": 3,
+      "case_id": "E2_lprism_impulse_N63_Nt64_a0p003_fgmres_eta1em05_ttamen",
+      "sha256": "7ceb495b782e313f94c5c4fba21abbde5625fda81d02b436716b3e6731cc9ee5"
+    },
+    {
+      "file": "tables_6_2_to_6_4/E3_AMEn_iter.pdf",
+      "data_file": "tables_6_2_to_6_4/E3_AMEn_iter.csv",
+      "source_run_id": "20261113_024337_e3",
+      "repeat_id": 1,
+      "case_id": "E3_variable_medium_N48_Nt48_a0p003_fgmres_eta1em05_Q4_ttamen",
+      "sha256": "47282f3a49aee6f683454dab9d44f782b9b5426ba058b74fff340ef4271f50b9"
+    }
+  ]
+}

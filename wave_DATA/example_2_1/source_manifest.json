@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "source_run_id": "20261113_004317_000_paper",
+  "source_records": "../source_runs/20261113_004317_000_paper/",
+  "paper_result": "Example 2.1 and Figure 2.1",
+  "timing": "Three timed repetitions; medians in summary.csv",
+  "compression": "Separate untimed diagnostic described in run_manifest.json",
+  "files_sha256": {
+    "block_compression.csv": "2b725a77306910b8cd153082096ffabf37affe4de449a203895eb16a7d6f7316",
+    "blocks_repeat1.csv": "2883ff293f281a3f90f037052e7c95fa3d7a5fd6ed013ec30f945b9d41c8fbc4",
+    "blocks_repeat2.csv": "f70e967f94a4e2cc925e346cb6f541d44933e6acdacc55be13d57572d5c218a7",
+    "blocks_repeat3.csv": "eddedf4356fbf7ee6c2ad62ab1eba203757475ced5a076211e267ad3a4f2ac46",
+    "compression_by_iteration.csv": "e5db7d6bcc78fbc228c11581f896af48619a2fc87ae5c6872f186023d86fc019",
+    "compression_summary.json": "7c2d48e0ae9084dc31110abfad43c21b7869cc5299c15240f18d3dc3609a0db8",
+    "figure_2_1_motivation_tt.pdf": "2e0ef0c69a3200e697d2d839ef88647413da64c38439eb4ad6f6c2c81f2436f9",
+    "figure_2_1_motivation_tt.png": "f9aa354b3c45bfb429cae2b5d1118131f2829d403f5c993936deef537eccdf00",
+    "outer_repeat1.csv": "7979c441368954e2f1c5f3d83f2b61e9230d6b87f899880b37458e3b3ce2dba2",
+    "outer_repeat2.csv": "60d146e14b7102362f20967d0c0627863213bc5eb9a7860c5c032bf73aaa5c74",
+    "outer_repeat3.csv": "517132d3fb37991485602870f491548f128446bb698e5f1ad8dd9ea1f01b15cb",
+    "raw_runs.csv": "229c0541f67464ecc0ff379cd145f22bbb0d9019681e115fb3f2c78e336fce02",
+    "run_manifest.json": "a5b4b0a8efbd964170ae5791bc36fddf2a41c5ac077910e1ec59346f5f62615b",
+    "spatial_tt_ranks.csv": "a806e0ab180f3fd907c18a654e96a05831036cda1242b01e67cdaa80050206df",
+    "spatial_unfolding_spectra.csv": "4036f5b0797493991ff4be117c63cab2f278ccc380b4ee55519e7d0f4dedc8eb",
+    "summary.csv": "3b0652d2cb5ce7f7e5580ee512858692650964b29c6e7abe28ae32cfdbeb21a3"
+  }
+}

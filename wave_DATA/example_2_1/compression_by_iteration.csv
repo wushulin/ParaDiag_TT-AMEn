@@ -1,0 +1,3 @@
+N,Nt,outer_iteration,tt_svd_tolerance,tt_core_bytes,dense_bytes,storage_percent,max_relative_error,max_rank,median_rank,max_direct_block_relres
+31,32,1,1e-05,106144,15252992,0.695889698231009,7.11483122024457e-06,3,1,2.93917982402629e-14
+31,32,2,1e-05,1356560,15252992,8.89373048907388,8.58883136370919e-06,10,10,2.91769172536579e-14

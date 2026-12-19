@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "collection": "example_2_1",
+  "profile": "paper",
+  "status": "completed",
+  "created_at": "2026-11-13 00:43:17",
+  "problem_kind": "M0_basic_wave",
+  "problem": {
+    "grid": [
+      31,
+      32
+    ],
+    "selftest_grid": [
+      5,
+      6
+    ],
+    "alpha": 0.003,
+    "step_solver": "sparse_backslash",
+    "tt_svd_tolerance": 1E-5,
+    "applications": "all",
+    "threads": 8
+  },
+  "N": 31,
+  "Nt": 32,
+  "T": 1,
+  "alpha": 0.003,
+  "outer_tol": 1E-6,
+  "eta_target": 1E-5,
+  "repetitions": 3,
+  "warmup_repetitions": 1,
+  "seeds": [
+    2.0260823E+7,
+    2.0260824E+7,
+    2.0260825E+7
+  ],
+  "warmup_seed": 2.0260822E+7,
+  "threads": 8,
+  "matlab_release": "2025a",
+  "platform": "PCWIN64",
+  "hardware_id": "PCWIN64|Intel64 Family 6 Model 183 Stepping 1, GenuineIntel|MATLAB-2025a|threads-8",
+  "tt_toolbox_version": "2.2.2",
+  "factor_policy": "backslash_each_call",
+  "completed_repetitions": 3,
+  "timing_definition": "backend preparation plus outer solve; excludes problem/RHS construction, diagnostics and output",
+  "step_b_definition": "matrix assembly, MATLAB A\\g including factorization, original-block residual check",
+  "diagnostic_input": "all preconditioner applications in a separate untimed FGMRES solve",
+  "figure_statistic": "per-block normalized unfolding spectra, pointwise maximum over all modes",
+  "dense_complex_bytes_per_entry": 16,
+  "config_hash": "7ce2e02f6052383bec56f88ccfe435c1b2a0d48660872190221d346d51ad52ff",
+  "diagnostic_iterations": 2
+}

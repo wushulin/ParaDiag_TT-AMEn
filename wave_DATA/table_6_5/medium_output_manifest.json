@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "source_run_id": "20261113_034304_q",
+  "source_collection": "revision_q",
+  "source_records": "../source_runs/20261113_034304_q/",
+  "hardware_id": "PCWIN64|Intel64 Family 6 Model 183 Stepping 1, GenuineIntel|MATLAB-2025a|threads-8",
+  "suite_config_hash": "37510860c226665a3a911df397fc70b2b5719545d82530015e5dcccfafe2221e",
+  "memory_budget_bytes": 16568995840.0,
+  "speedup_definition": "GMRES-ILUTP median total time divided by TT-AMEn median total time",
+  "files": [
+    "table_6_5_medium_ttamen_vs_gmres_ilutp.csv"
+  ]
+}
