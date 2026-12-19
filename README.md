@@ -27,17 +27,17 @@ Tables are saved in `results/paper_tables/` and figures in `results/paper_figure
 | Table 6.5 | `run_experiments('Q')` | Two-, four- and eight-term media at a fixed grid | `table_6_5_medium_ttamen_vs_gmres_ilutp.csv` |
 | Figure 6.1 | `run_experiments('figure_6_1')` | Richardson and FGMRES residual bounds | `figure_6_1_residual_bounds.csv`; `figure_6_1_residual_bounds.pdf` |
 
+Run `run_full_reproduction` to reproduce all experiments, or `run_quick_checks` to perform the algebraic tests only.
+
 To run selected examples together, use, for example, `run_experiments('E1','E3')`.
 With no arguments, this driver runs E1, E2, E3 and Q.
 New results are written to `results/`; `wave_DATA/` holds the supplied paper results.
 
 ## View or redraw the supplied results
 
-The [data index](wave_DATA/README.md) links every paper figure and table to its PDF or CSV. These files can be viewed directly.
+The [data index](wave_DATA/README.md) lists the figures and numerical data reported in the paper.
 
-To redraw Figure 2.1, run `plot_figure_2_1`. To redraw Figure 6.1, run `plot_figure_6_1`.
-Both commands read `wave_DATA/` and write PDF and PNG files to `results/paper_figures/`.
-Figures 6.2–6.4 are supplied as PDFs with the corresponding sweep counts in CSV format.
-The E1, E2, and E3 drivers call [plot_amen_sweeps.m](src/output/plot_amen_sweeps.m) to plot the AMEn sweeps per transformed block at each FGMRES iteration from the run records.
+Run `plot_figure_2_1` or `plot_figure_6_1` to redraw Figures 2.1 and 6.1 from the supplied data.
+Figures 6.2–6.4 and their corresponding sweep-count CSV files are provided in `wave_DATA/`.
 
-See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for numerical settings and measurement definitions and [LICENSE](LICENSE) for the project license.
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for numerical settings and measurement definitions.
