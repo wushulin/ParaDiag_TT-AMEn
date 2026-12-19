@@ -3,24 +3,6 @@
 This repository contains the MATLAB code and numerical data for the paper
 *Inexact TT-AMEn ParaDiag Preconditioner for Wave Problems* by Qiong Xia and Shu-Lin Wu.
 
-## Main folder
-
-| MATLAB file | Purpose |
-| --- | --- |
-| [run_example_2_1.m](run_example_2_1.m) | Record the timings for Example 2.1 and the block compression data for Figure 2.1. |
-| [run_parameter_study.m](run_parameter_study.m) | Vary the circulant parameter and block tolerance for Table 6.1. |
-| [run_experiments.m](run_experiments.m) | Run Examples 1-3, the coefficient complexity study, or the residual bound experiment in Section 6. |
-| [plot_figure_2_1.m](plot_figure_2_1.m) | Plot the normalized singular values and TT ranks of the spatial block solutions in Figure 2.1. |
-| [plot_figure_6_1.m](plot_figure_6_1.m) | Plot the Richardson and FGMRES residuals and their theoretical bounds in Figure 6.1. |
-| [run_full_reproduction.m](run_full_reproduction.m) | Run the algebraic tests and all experiments in the paper. |
-| [run_quick_checks.m](run_quick_checks.m) | Run the algebraic tests via [run_tests.m](run_tests.m). |
-| [resume_run.m](resume_run.m) | Continue an interrupted experiment. |
-| [finish_run.m](finish_run.m) | Validate completed runs and export the tables and figures. |
-| [build_example_2_1_outputs.m](build_example_2_1_outputs.m) | Export the statistics for Example 2.1. |
-| [build_figure_6_1_output.m](build_figure_6_1_output.m) | Export the residual and bound curves for Figure 6.1. |
-| [build_comparison_outputs.m](build_comparison_outputs.m) | Export the solver comparisons for Tables 6.2-6.4. |
-| [build_medium_outputs.m](build_medium_outputs.m) | Export the coefficient complexity results for Table 6.5. |
-
 ## Folders
 
 - [config](config/) contains the numerical settings and parameter ranges.
