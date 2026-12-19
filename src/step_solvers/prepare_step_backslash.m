@@ -1,0 +1,6 @@
+function state=prepare_step_backslash(~)
+%PREPARE_STEP_BACKSLASH A\g at every call, without persistent factors.
+state=struct('success',true,'reason','ok','failure_reason','', ...
+    'factor_policy','backslash_each_call','persistent_storage_entries',0, ...
+    'persistent_storage_bytes',0,'cached_factor_count',0);
+end
